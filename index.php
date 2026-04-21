@@ -67,7 +67,49 @@
 <div id="modal-overlay" class="modal-overlay">
     <div class="modal"></div>
 </div>
- 
+ <!-- SEKCJA O MNIE -->
+<section class="about-section">
+    <div class="about-inner">
+        <div class="about-left">
+            <div class="about-avatar">PM</div>
+            <div class="about-social">
+                <span class="social-pill">💪 Trener</span>
+                <span class="social-pill">🏆 Zawodnik</span>
+                <span class="social-pill">📍 Polska</span>
+            </div>
+        </div>
+        <div class="about-right">
+            <div class="about-badge">ZAŁOŻYCIEL</div>
+            <h2 class="about-name">Patryk Myśliwek</h2>
+            <p class="about-title">Personal Trainer & Web Developer</p>
+            <p class="about-desc">
+                Cześć! Jestem Patryk — trener personalny z 6-letnim doświadczeniem 
+                w branży fitness. Swoją przygodę z siłownią zacząłem w wieku 16 lat 
+                i od tamtej pory sport stał się moją największą pasją. Ukończyłem 
+                kurs trenera personalnego oraz dietetyki sportowej. Stworzyłem 
+                GymPlanner żeby każdy — bez względu na poziom zaawansowania — 
+                mógł mieć dostęp do profesjonalnych planów treningowych za darmo.
+            </p>
+            <div class="about-stats">
+                <div class="about-stat">
+                    <span class="as-num">6+</span>
+                    <span class="as-label">Lat doświadczenia</span>
+                </div>
+                <div class="about-stat">
+                    <span class="as-num">200+</span>
+                    <span class="as-label">Zadowolonych klientów</span>
+                </div>
+                <div class="about-stat">
+                    <span class="as-num">4</span>
+                    <span class="as-label">Plany treningowe</span>
+                </div>
+            </div>
+            <div class="about-quote">
+                "Nie ma złej pogody na trening — jest tylko słaba motywacja."
+            </div>
+        </div>
+    </div>
+</section>
 <!-- FOOTER -->
 <footer>
     <p>GymPlanner &copy; <?php echo date('Y'); ?> · Zbudowane przez <strong>Ciebie</strong> 💪</p>

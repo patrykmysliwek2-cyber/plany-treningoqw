@@ -142,7 +142,14 @@ function renderPlan(data) {
             if (ex) openModal(ex);
         });
     });
+section.classList.remove('plan-2','plan-3','plan-4','plan-5');
+document.getElementById('plan-header').classList.remove('plan-2','plan-3','plan-4','plan-5');
+document.getElementById('day-tabs').classList.remove('plan-2','plan-3','plan-4','plan-5');
 
+const planClass = 'plan-' + state.currentDays;
+section.classList.add(planClass);
+document.getElementById('plan-header').classList.add(planClass);
+document.getElementById('day-tabs').classList.add(planClass);
     // Scroll do planu
     setTimeout(() => {
         document.getElementById('plan-header').scrollIntoView({ behavior: 'smooth', block: 'start' });
@@ -195,8 +202,22 @@ function switchDay(index) {
     });
 
     document.querySelectorAll('.day-block').forEach((block, i) => {
-        block.classList.toggle('active', i === index);
+        block.classList.remove('active');
     });
+
+    // Krótkie opóźnienie żeby animacja się resetowała
+    setTimeout(() => {
+        const activeBlock = document.getElementById('day-block-' + index);
+        if (activeBlock) {
+            activeBlock.classList.add('active');
+            // Reset animacji na kartach
+            activeBlock.querySelectorAll('.exercise-card').forEach(card => {
+                card.style.animation = 'none';
+                card.offsetHeight; // wymusza reset
+                card.style.animation = '';
+            });
+        }
+    }, 50);
 }
 
 // ===========================
