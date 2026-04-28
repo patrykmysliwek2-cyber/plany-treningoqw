@@ -5,9 +5,20 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>GymPlanner — Twój Plan Treningowy</title>
     <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="navbar_style.css">
 </head>
 <body>
- 
+ <!-- NAWIGACJA -->
+<nav class="navbar">
+    <div class="nav-logo">GYM<span>PLANNER</span></div>
+    <ul class="nav-links">
+        <li><a href="index.php" class="active">🏠 Plany</a></li>
+        <li><a href="sterydy.php">💉 Sterydy</a></li>
+        <li><a href="suplementy.php">💊 Suplementy</a></li>
+        <li><a href="witaminy.php">🌿 Witaminy</a></li>
+        <li><a href="cykle.php">🔄 Cykle</a></li>
+    </ul>
+</nav>
 <!-- HERO -->
 <section class="hero">
     <div class="hero-badge">🔥 Twój Trener Online</div>
